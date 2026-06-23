@@ -1,0 +1,102 @@
+[
+  {
+    "id": "h1",
+    "titleEn": "Fajr Prayer",
+    "titleAr": "صلاة الفجر",
+    "titleRu": "Намаз Фаджр",
+    "icon": "🕌",
+    "category": "prayer",
+    "reference": "Quran 17:78",
+    "benefit": "Whoever prays Fajr is under the protection of Allah"
+  },
+  {
+    "id": "h2",
+    "titleEn": "Morning Adhkar",
+    "titleAr": "أذكار الصباح",
+    "titleRu": "Утренние азкары",
+    "icon": "🌅",
+    "category": "dhikr",
+    "reference": "Hisnul Muslim",
+    "benefit": "Protection and blessings for the day"
+  },
+  {
+    "id": "h3",
+    "titleEn": "Evening Adhkar",
+    "titleAr": "أذكار المساء",
+    "titleRu": "Вечерние азкары",
+    "icon": "🌙",
+    "category": "dhikr",
+    "reference": "Hisnul Muslim",
+    "benefit": "Protection and blessings for the night"
+  },
+  {
+    "id": "h4",
+    "titleEn": "Read Quran",
+    "titleAr": "قراءة القرآن",
+    "titleRu": "Чтение Корана",
+    "icon": "📖",
+    "category": "quran",
+    "reference": "Sahih Bukhari",
+    "benefit": "Every letter earns 10 good deeds"
+  },
+  {
+    "id": "h5",
+    "titleEn": "100x Istighfar",
+    "titleAr": "١٠٠ مرة استغفار",
+    "titleRu": "100 раз истигфар",
+    "icon": "🤲",
+    "category": "dhikr",
+    "reference": "Sahih Muslim",
+    "benefit": "The Prophet ﷺ sought forgiveness 100 times daily"
+  },
+  {
+    "id": "h6",
+    "titleEn": "Surah Al-Kahf (Friday)",
+    "titleAr": "سورة الكهف (الجمعة)",
+    "titleRu": "Сура Кахф (пятница)",
+    "icon": "✨",
+    "category": "quran",
+    "reference": "Sahih Muslim",
+    "benefit": "Light between the two Fridays, protection from Dajjal"
+  },
+  {
+    "id": "h7",
+    "titleEn": "Tahajjud Prayer",
+    "titleAr": "صلاة التهجد",
+    "titleRu": "Намаз Тахаджуд",
+    "icon": "⭐",
+    "category": "prayer",
+    "reference": "Quran 17:79",
+    "benefit": "The Lord descends to the lowest heaven in the last third of the night"
+  },
+  {
+    "id": "h8",
+    "titleEn": "Fasting (Monday/Thursday)",
+    "titleAr": "صيام الاثنين والخميس",
+    "titleRu": "Пост (пн/чт)",
+    "icon": "🌙",
+    "category": "sunnah",
+    "reference": "At-Tirmidhi",
+    "benefit": "Deeds are presented to Allah on Monday and Thursday"
+  },
+  {
+    "id": "h9",
+    "titleEn": "Sadaqah",
+    "titleAr": "الصدقة",
+    "titleRu": "Садака",
+    "icon": "💝",
+    "category": "sunnah",
+    "reference": "Sahih Bukhari",
+    "benefit": "Sadaqah extinguishes sins like water extinguishes fire"
+  },
+  {
+    "id": "h10",
+    "titleEn": "Ayatul Kursi after Prayer",
+    "titleAr": "آية الكرسي بعد الصلاة",
+    "titleRu": "Аятуль Курси после намаза",
+    "icon": "🔷",
+    "category": "dhikr",
+    "reference": "An-Nasai",
+    "benefit": "Nothing prevents entry to Paradise except death"
+  }
+]
